@@ -1,3 +1,5 @@
+[Installation](https://github.com/jamesmehorter/device-theme-switcher/#installation) | [Features](https://github.com/jamesmehorter/device-theme-switcher/wiki/Features) | [Screenshots](https://github.com/jamesmehorter/device-theme-switcher/wiki/#Screenshots) | [FAQ](https://github.com/jamesmehorter/device-theme-switcher/wiki/#FAQ) | [Changelog](https://github.com/jamesmehorter/device-theme-switcher/wiki/#Changelog) | [Credits](https://github.com/jamesmehorter/device-theme-switcher/#credits)
+
 After cloning this repository into your wp-content/plugins/ directory you can immediately activate it and begin using the plugin. However, if you wish to contribute to the development of this plugin you'll also need to do the following.
 
 **Running Grunt** - We use Grunt tasks to compile Sass and JavaScript, generate the i18n *.pot file, and if present; create *.mo files for each *.po translation file.
