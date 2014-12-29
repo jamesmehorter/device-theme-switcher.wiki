@@ -1,5 +1,3 @@
-## Screenshots
-
 *View of the 'Appearance > Device Themes' page*
 ![View of the Device Theme Switcher settings](https://raw.github.com/jamesmehorter/device-theme-switcher/develop/assets/images/screenshot-1-large.jpg "View of the Device Theme Switcher settings")
 

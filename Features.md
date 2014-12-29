@@ -1,5 +1,3 @@
-## Features
-
 #### URL Switching - __NEW__ *in Version 2.0!*
 
 Your device themes can be easily accessed to 'test' and see what other devices see.

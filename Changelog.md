@@ -1,4 +1,3 @@
-## Changelog
 * _Version 2.9.2 - Released 12/19/2013_
     * HOTFIX - Completely removed the use of a singleton base class. It just doesn't work for PHP <= 5.2 which we still have to support unfortunately.
 
