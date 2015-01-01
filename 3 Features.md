@@ -1,5 +1,3 @@
-[Installation](https://github.com/jamesmehorter/device-theme-switcher/#installation) | [Features](https://github.com/jamesmehorter/device-theme-switcher/wiki/Features) | [Screenshots](https://github.com/jamesmehorter/device-theme-switcher/wiki/#Screenshots) | [FAQ](https://github.com/jamesmehorter/device-theme-switcher/wiki/#FAQ) | [Changelog](https://github.com/jamesmehorter/device-theme-switcher/wiki/#Changelog) | [Credits](https://github.com/jamesmehorter/device-theme-switcher/#credits)
-
 #### URL Switching - __NEW__ *in Version 2.0!*
 
 Your device themes can be easily accessed to 'test' and see what other devices see.
