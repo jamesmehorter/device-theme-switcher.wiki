@@ -43,7 +43,7 @@ Link Styling Example (For Tempalte Tags, Widgets, or Shortcodes):
 
 #### DTS Class
 
-The DTS Class contains all the current device theme switcher settings and the current user device. You can access the DTS Class anywhere in themes. This could be helpful if for instance, you want one theme to power all devices and are willing to write your own code logic with conditionals and such.
+The DTS Class contains all the current device theme switcher settings and the current user device. You can access the DTS Class in themes and plugins. This could be helpful if for instance, you want one theme to power all devices and are willing to write your own code logic with conditionals and such.
 
     <?php
         //Access the device theme switcher object anywhere in your theme or plugin
