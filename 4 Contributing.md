@@ -10,10 +10,10 @@ After cloning this repository into your wp-content/plugins/ directory you can im
 
 1. Install temporary WP for testing - Follow step 3 here https://github.com/wp-cli/wp-cli/wiki/Plugin-Unit-Tests (we've already done steps 1 and 2 for you :))
 
+_VVV Example:_
  ```bash
-VVV Example:
-cd /srv/www/wordpress-default/wp-content/plugins/device-theme-switcher⋅⋅
-bash bin/install-wp-tests.sh wordpress_test root root localhost latest⋅⋅
+$ cd /srv/www/wordpress-default/wp-content/plugins/device-theme-switcher
+$ bash bin/install-wp-tests.sh wordpress_test root root localhost latest
 ```
 
 2. Install [phpunit](https://phpunit.de/)
