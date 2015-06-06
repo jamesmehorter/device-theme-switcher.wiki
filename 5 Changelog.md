@@ -1,5 +1,13 @@
-* _Version 2.9.2 - Released 12/19/2013_
-    * HOTFIX - Completely removed the use of a singleton base class. It just doesn't work for PHP <= 5.2 which we still have to support unfortunately.
+* _Version 3.0.0 - Released XX/XX/2015_
+    * FIX - Corrected an issue with the plugin update code which caused some user's to not receive the complete update routine
+    * FIX - Added rel="nofollow" to the device switcher <a> links which the plugin creates. Thanks ljmac for this! https://wordpress.org/support/topic/please-make-theme-switcher-link-no-follow?replies=2
+    * IMPROVEMENT - Rewrote several aspects of the plugin to improve testability, which ultimately improve the codebase architecture and readability 
+    * IMPROVEMENT - Introduced initial phpunit tests for the plugin
+    * IMPROVEMENT - Moved the massive Github readme into sections in a new Github wiki
+    * IMPROVEMENT - Implemented Travis on-the-fly testing integration for Github
+
+* _Version 2.9.2 - Released 12/19/2014_
+    * HOTFIX - Completely removed the use of a singleton base class. It just doesn't work for PHP <= 5.2 which we must support.
 
 * _Version 2.9.1 - Released 12/18/2014_
     * HOTFIX - Removed use of Late Static Binding which is a PHP 5.3 feature, though WordPress supports back to PHP 5.2.4. Thank you Craig S. for pointing this out!
