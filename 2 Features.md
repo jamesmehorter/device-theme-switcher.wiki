@@ -1,4 +1,4 @@
-#### URL Switching - __NEW__ *in Version 2.0!*
+#### URL Switching
 
 Your device themes can be easily accessed to 'test' and see what other devices see.
 
@@ -7,7 +7,7 @@ Your device themes can be easily accessed to 'test' and see what other devices s
     www.mywebsite.com/?theme=low_support
     www.mywebsite.com/?theme=active
 
-#### Template Tags, Shortcodes, and Widgets - __NEW__ *in Version 2.0!*
+#### Template Tags, Shortcodes, and Widgets
 
 Template Tags, Shortcodes, and Widgets all output a simple HTML anchor tag which links to the mobile/active theme for the website by using URL Switching (See Above).
 
@@ -41,7 +41,7 @@ Link Styling Example (For Tempalte Tags, Widgets, or Shortcodes):
             }
     </style>
 
-#### DTS Class - __NEW__ *in Version 2.0!*
+#### DTS Class
 
 The DTS Class contains all the current device theme switcher settings and the current user device. You can access the DTS Class anywhere in themes. This could be helpful if for instance, you want one theme to power all devices and are willing to write your own code logic with conditionals and such.
 
