@@ -5,6 +5,7 @@
     * IMPROVEMENT - Introduced initial phpunit tests for the plugin
     * IMPROVEMENT - Moved the massive Github readme into sections in a new Github wiki
     * IMPROVEMENT - Implemented Travis on-the-fly testing integration for Github
+    * IMPROVEMENT - Implemented Grunt for SASS & JS complilation, and automated *.pot file creation for translators.
 
 * _Version 2.9.2 - Released 12/19/2014_
     * HOTFIX - Completely removed the use of a singleton base class. It just doesn't work for PHP <= 5.2 which we must support.
