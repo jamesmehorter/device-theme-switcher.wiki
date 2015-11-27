@@ -15,11 +15,11 @@ Template Tags, Shortcodes, and Widgets all output a simple HTML anchor tag which
 
 Template tags can be used in any theme or plugin file.
 
-    //Display a link to 'View Full Website'
-    <?php link_to_full_website($link_text = "View Full Website", $css_classes = array(), $echo = true) ?>
+    // Display a link to 'View Full Website'
+    <?php link_to_full_website( $link_text = "View Full Website", $css_classes = array(), $echo = true ); ?>
 
-    //Display a link to 'Return to Mobile Website'
-    <?php link_back_to_device($link_text = "Return to Mobile Website", $css_classes = array(), $echo = true) ?>
+    // Display a link to 'Return to Mobile Website'
+    <?php link_back_to_device( $link_text = "Return to Mobile Website", $css_classes = array(), $echo = true ); ?>
 
 Shortcodes can be used in the content of any post, page, or custom-post-type.
 
@@ -29,7 +29,7 @@ Shortcodes can be used in the content of any post, page, or custom-post-type.
 
 The anchor tags output with a CSS class of 'dts-link'. The 'View Full Website' anchor tag also has a class of 'to-full-website' and the 'Return to the Mobile Website' link has an additional class of 'back-to-mobile'.
 
-Link Styling Example (For Tempalte Tags, Widgets, or Shortcodes):
+Link Styling Example (For Template Tags, Widgets, or Shortcodes):
 
     <style type="text/css">
         .dts-link {
