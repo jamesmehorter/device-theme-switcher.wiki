@@ -4,6 +4,9 @@
 #### Are WordPress child themes supported?
 Yes!
 
+#### How do I display 'View Full Website' and 'Back to Mobile Site' links?
+See our [Features page](https://github.com/jamesmehorter/device-theme-switcher/wiki/2-Features) for details on using Widgets, Template Tags, or Shortcodes to display 'View Full Website' and 'Back to Mobile Site' links.
+
 #### Help!? My theme isn't working!
 If your theme does not work as expected on any of the devices-*the issue is with the theme, NOT with the plugin!* Follow [typical WordPress debugging practices](http://codex.wordpress.org/Debugging_in_WordPress) to find and correct the issue in your theme (Or possibly another plugin). The only theme-requirement this plugin relies on is that you have [properly-written WordPress themes](http://codex.wordpress.org/Theme_Development#Theme_Development_Standards). If your theme activates in Appearance > Themes and you can preview the theme in your computer's browser-then it is 'properly-written' as far as Device Theme Switcher is concerned.
 

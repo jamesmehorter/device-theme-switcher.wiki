@@ -6,6 +6,8 @@ Your device themes can be easily accessed to 'test' and see what other devices s
     www.mywebsite.com/?theme=tablet
     www.mywebsite.com/?theme=low_support
     www.mywebsite.com/?theme=active
+    
+You can also use these ?theme= query strings in themes for your users—however, our built in template tags also retain the page the user is currently on and any other query string variables in the URL.
 
 #### Template Tags, Shortcodes, and Widgets
 
@@ -25,7 +27,7 @@ Shortcodes can be used in the content of any post, page, or custom-post-type.
 
     [link_back_to_device link_text="Return to Mobile Website" css_classes="red-text, alignright"]
 
-The anchor tags that output both have a CSS class: 'dts-link'. The 'View Full Website' anchor tag also has a class of 'to-full-website' and the 'Return to the Mobile Website' link has an additional class of 'back-to-mobile'. This CSS can be used anywhere in your theme or style.css file.
+The anchor tags output with a CSS class of 'dts-link'. The 'View Full Website' anchor tag also has a class of 'to-full-website' and the 'Return to the Mobile Website' link has an additional class of 'back-to-mobile'.
 
 Link Styling Example (For Tempalte Tags, Widgets, or Shortcodes):
 
@@ -43,15 +45,18 @@ Link Styling Example (For Tempalte Tags, Widgets, or Shortcodes):
 
 #### DTS Class
 
-The DTS Class contains all the current device theme switcher settings and the current user device. You can access the DTS Class in themes and plugins. This could be helpful if for instance, you want one theme to power all devices and are willing to write your own code logic with conditionals and such.
+The DTS_Switcher class creates an object which contains all the run-time device theme switcher settings and the current visitor device. You can access this class object anywhere in your theme or plugin:
 
     <?php
         //Access the device theme switcher object anywhere in your theme or plugin
-        global $dts
-
+        $dts = get_dts_switcher();
+    
+        //use it..
+        if ( $dts->device == 'tablet' ) do_something() ;
+    
         //See what's in there..
-        print_r($dts) ;
-
+        print_r( $dts ) ;
+    
         DTS_Switcher Object
         (
             [handheld_theme] => Array
@@ -79,9 +84,6 @@ The DTS Class contains all the current device theme switcher settings and the cu
                     [stylesheet] => responsive
                 )
             [device] => active (Possible values: active, handheld, tablet, and low_support)
-            [theme_override] => tablet (I was given the active theme [I'm on a computer] and I used a url parameter [site.com?theme=tablet] to view the tablet theme)
+            [theme_override] => tablet (Possible Values: See Above)(Explanation: I'm on a computer, so my device is 'active' [I get the active theme] and I used a URL parameter [site.com?theme=tablet] to view the tablet theme)
         )
-
-        //use it..
-        if ($dts->device == 'tablet') do_something() ;
     ?>
