@@ -1,4 +1,8 @@
-* _Version 3.0.0 - Released XX/XX/2015_
+* _Version 3.0.1 - Released 11/27/2015_
+    * IMPROVEMENT - Minor improvements to the link-building code
+    * Documentation revisions and relocated some items to our Github Wiki
+    
+* _Version 3.0.0 - Released 10/23/2015_
     * New banner and icon! :) 
     * FIX - Corrected an issue with the plugin update code which caused some user's to not receive the complete update routine
     * FIX - Added rel="nofollow" to the device switcher <a> links which the plugin creates. [Thanks ljmac for this!](https://wordpress.org/support/topic/please-make-theme-switcher-link-no-follow?replies=2)
