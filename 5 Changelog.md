@@ -1,3 +1,6 @@
+* _Version 3.0.2 - Released 01/23/2017_
+    * IMPROVEMENT - Add Cloudfront Header Support - [Thanks Dan B!](https://github.com/jamesmehorter/device-theme-switcher/pull/15)
+
 * _Version 3.0.1 - Released 11/27/2015_
     * IMPROVEMENT - Minor improvements to the link-building code
     * Documentation revisions and relocated some items to our Github Wiki
